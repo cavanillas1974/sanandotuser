@@ -1,0 +1,9 @@
+{
+  "name": "Curando tu Ser",
+  "description": "Una aplicación que integra la sabiduría herbolaria ancestral de los abuelos con la ciencia moderna de la biodisponibilidad y fitoquímica.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
